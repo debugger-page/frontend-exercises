@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>The frozen report · debugger;</title>
+<link rel="icon" href="../assets/logo.png">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="brand" href="../index.html"><img src="../assets/logo.png" alt=""><span>debugger<b>;</b></span></a>
+<h1>The frozen report</h1>
+<p class="mute">Frontend · Ep 2 · How JavaScript runs</p>
+<p>Press <strong>Build report</strong>, then try to cancel it. Something is wrong. Fix it in <code>app.js</code>, reload, and check your work.</p>
+
+<div class="card">
+  <h2>Orders report</h2>
+  <p class="mute">3000 orders to sign</p>
+  <button id="build">Build report</button>
+  <button id="cancel">Cancel</button>
+  <p id="status">Ready</p>
+</div>
+
+<div class="card">
+  <h2>Did you fix it?</h2>
+  <p class="mute">Four checks. It takes about 10 seconds; keep this tab open and in front.</p>
+  <button id="check" class="main">Check my work</button>
+  <ul id="results" aria-live="polite"></ul>
+</div>
+<script src="app.js"></script>
+<script src="check.js"></script>
+</body>
+</html>

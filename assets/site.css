@@ -1,0 +1,19 @@
+@font-face { font-family: Plex; src: url(fonts/IBMPlexSansArabic-Regular.ttf); font-weight: 400 }
+@font-face { font-family: Plex; src: url(fonts/IBMPlexSansArabic-Bold.ttf); font-weight: 700 }
+@font-face { font-family: Mono; src: url(fonts/JetBrainsMono.ttf); font-weight: 100 800 }
+:root { --bg: #17161b; --panel: #211f27; --line: #3b3843; --text: #f4f1ea; --mute: #b3adb9; --red: #ff4d5e; --go: #4fc9b4; --amber: #f2b33d }
+* { box-sizing: border-box }
+body { margin: 0 auto; max-width: 860px; padding: 32px 20px 64px; background: var(--bg); color: var(--text); font: 400 18px/1.6 Plex, system-ui, sans-serif }
+h1 { font-size: 40px; line-height: 1.2; margin: 32px 0 8px } h2 { margin: 40px 0 8px } p { margin: 8px 0 16px }
+a { color: var(--go) } code { font-family: Mono, monospace; font-size: .9em; color: var(--amber) }
+.brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 24px; color: var(--text); text-decoration: none } .brand img { width: 44px } .brand b { color: var(--red) }
+.mute { color: var(--mute) }
+.card { display: block; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 20px 24px; margin: 16px 0; color: var(--text) }
+.card h2, .card h3 { margin: 0 0 4px }
+.tag { display: inline-block; background: var(--red); color: #17161b; font-weight: 700; font-size: 14px; border-radius: 6px; padding: 2px 10px; margin-bottom: 8px }
+button { font: 700 17px Plex, system-ui, sans-serif; color: var(--text); background: transparent; border: 2px solid var(--line); border-radius: 10px; padding: 10px 20px; cursor: pointer; margin: 0 8px 8px 0 }
+button:hover { border-color: var(--text) } button:focus-visible, a:focus-visible { outline: 3px solid var(--amber); outline-offset: 2px } button:disabled { opacity: .5; cursor: wait }
+button.main { background: var(--red); border-color: var(--red); color: #17161b }
+#status { font: 700 24px Mono, monospace; min-height: 40px; margin: 12px 0 0 }
+#results { list-style: none; padding: 0; margin: 12px 0 0 } #results li { font: 400 16px/1.5 Mono, monospace; padding: 8px 0; border-top: 1px solid var(--line) }
+#results .pass { color: var(--go) } #results .fail { color: var(--red) }

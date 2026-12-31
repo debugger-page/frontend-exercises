@@ -1,0 +1,14 @@
+name: Something is wrong or unclear
+description: A check that fails when it shouldn't, a mistake, or an explanation that isn't clear
+body:
+  - type: input
+    id: where
+    attributes: { label: Which exercise or page?, placeholder: 02-how-javascript-runs }
+    validations: { required: true }
+  - type: textarea
+    id: what
+    attributes: { label: What did you see, and what did you expect?, description: Arabic or English. Please describe the problem without posting your solution. }
+    validations: { required: true }
+  - type: input
+    id: env
+    attributes: { label: Browser and version }
