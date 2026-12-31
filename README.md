@@ -21,7 +21,7 @@ You don't need to watch anything first. Every folder explains what it needs.
 | Ep | Topic | In this repo | Video |
 |---|---|---|---|
 | 1 | [How the browser works](01-how-the-browser-works) | 6 demos to run | [Watch](https://youtu.be/33ZThayQdeM) (12 min) |
-| 2 | [How JavaScript runs](02-how-javascript-runs) | **Exercise:** the frozen report | [Watch](https://youtu.be/JHBV4muz-x0) (10 min) |
+| 2 | [The event loop](02-how-javascript-runs) | **Exercise:** the frozen report | [Watch](https://youtu.be/JHBV4muz-x0) (10 min) |
 
 More topics are added as the episodes come out.
 
