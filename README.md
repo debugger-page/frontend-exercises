@@ -27,15 +27,14 @@ More topics are added as the episodes come out.
 
 ## How it works
 
-- **There are no solutions here, on purpose.** Getting stuck and finding the way out is the part that teaches you.
+- **Getting stuck is normal.** Stay with the problem: guess, try, read, try again. The moment you find the way out is the real lesson.
 - **The checks are the judge.** If they all pass, you solved it, whatever your code looks like.
 - **Everything you need is free.** Each folder lists the ideas to understand and where to read about them.
 - **Solved one?** Keep it in your own fork. It's your work.
 
 ## Found a problem?
 
-If a check is wrong or an explanation isn't clear, [open an issue](../../issues/new/choose). Please don't post solutions in
-issues or pull requests, so the next person gets the same chance.
+If a check is wrong or an explanation isn't clear, [open an issue](../../issues/new/choose). Arabic or English, both are welcome.
 
 ## Follow debugger;
 
