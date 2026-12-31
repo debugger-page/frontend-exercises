@@ -21,7 +21,7 @@
 | الحلقة | الـ topic | هنا هتلاقي | الفيديو |
 |---|---|---|---|
 | 1 | [How the browser works](01-how-the-browser-works) | ست demos تشغّلهم | [اتفرّج](https://youtu.be/33ZThayQdeM) (12 دقيقة) |
-| 2 | [How JavaScript runs](02-how-javascript-runs) | **Exercise:** الـ report اللي بيهنّج | قريب |
+| 2 | [How JavaScript runs](02-how-javascript-runs) | **Exercise:** الـ report اللي بيهنّج | [اتفرّج](https://youtu.be/JHBV4muz-x0) (10 دقايق) |
 
 ## الفكرة ماشية إزاي
 

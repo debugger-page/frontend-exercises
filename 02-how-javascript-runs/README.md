@@ -1,6 +1,6 @@
 # How JavaScript runs
 
-**Frontend · Ep 2** · Video coming soon · [All topics](../README.md)
+**Frontend · Ep 2** · [Watch the episode](https://youtu.be/JHBV4muz-x0) (Egyptian Arabic, 10 minutes, English subtitles) · [All topics](../README.md)
 
 ## The topic in one minute
 
