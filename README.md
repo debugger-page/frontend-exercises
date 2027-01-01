@@ -13,7 +13,7 @@ You don't need to watch anything first. Every folder explains what it needs.
 ## Start in two minutes
 
 1. **Get the files.** Press the green **Code** button above, then **Download ZIP**. Or fork the repo and clone your copy.
-2. **Open the exercise.** Double-click [`02-how-javascript-runs/index.html`](02-how-javascript-runs). Nothing to install.
+2. **Open the exercise.** Double-click [`02-the-event-loop/index.html`](02-the-event-loop). Nothing to install.
 3. **Fix it.** Edit `app.js`, reload the page, and press **Check my work**.
 
 ## Pick a topic
@@ -21,7 +21,7 @@ You don't need to watch anything first. Every folder explains what it needs.
 | Ep | Topic | In this repo | Video |
 |---|---|---|---|
 | 1 | [How the browser works](01-how-the-browser-works) | 6 demos to run | [Watch](https://youtu.be/33ZThayQdeM) (12 min) |
-| 2 | [The event loop](02-how-javascript-runs) | **Exercise:** the frozen report | [Watch](https://youtu.be/JHBV4muz-x0) (10 min) |
+| 2 | [The event loop](02-the-event-loop) | **Exercise:** the frozen report | [Watch](https://youtu.be/JHBV4muz-x0) (10 min) |
 
 More topics are added as the episodes come out.
 

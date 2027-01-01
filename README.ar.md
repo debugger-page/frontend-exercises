@@ -13,7 +13,7 @@
 ## ابدأ في دقيقتين
 
 1. **نزّل الـ files.** دوس على زرار **Code** الأخضر فوق، وبعدين **Download ZIP**. أو اعمل fork وclone للنسخة بتاعتك.
-2. **افتح الـ exercise.** افتح الـ file اللي اسمه `index.html` جوّه [الـ folder ده](02-how-javascript-runs). مش محتاج تعمل install لأي حاجة.
+2. **افتح الـ exercise.** افتح الـ file اللي اسمه `index.html` جوّه [الـ folder ده](02-the-event-loop). مش محتاج تعمل install لأي حاجة.
 3. **حلّ المشكلة.** عدّل في `app.js`، اعمل reload، ودوس **Check my work**.
 
 ## اختار topic
@@ -21,7 +21,7 @@
 | الحلقة | الـ topic | هنا هتلاقي | الفيديو |
 |---|---|---|---|
 | 1 | [How the browser works](01-how-the-browser-works) | ست demos تشغّلهم | [اتفرّج](https://youtu.be/33ZThayQdeM) (12 دقيقة) |
-| 2 | [The event loop](02-how-javascript-runs) | **Exercise:** الـ report اللي بيهنّج | [اتفرّج](https://youtu.be/JHBV4muz-x0) (10 دقايق) |
+| 2 | [The event loop](02-the-event-loop) | **Exercise:** الـ report اللي بيهنّج | [اتفرّج](https://youtu.be/JHBV4muz-x0) (10 دقايق) |
 
 ## الفكرة ماشية إزاي
 

@@ -3,7 +3,7 @@ description: A check that fails when it shouldn't, a mistake, or an explanation 
 body:
   - type: input
     id: where
-    attributes: { label: Which exercise or page?, placeholder: 02-how-javascript-runs }
+    attributes: { label: Which exercise or page?, placeholder: 02-the-event-loop }
     validations: { required: true }
   - type: textarea
     id: what
