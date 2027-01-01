@@ -13,8 +13,8 @@
 ## ابدأ في دقيقتين
 
 1. **نزّل الـ files.** دوس على زرار **Code** الأخضر فوق، وبعدين **Download ZIP**. أو اعمل fork وclone للنسخة بتاعتك.
-2. **افتح الـ exercise.** افتح الـ file اللي اسمه `index.html` جوّه [الـ folder ده](02-the-event-loop). مش محتاج تعمل install لأي حاجة.
-3. **حلّ المشكلة.** عدّل في `app.js`، اعمل reload، ودوس **Check my work**.
+2. **افتح exercise.** اختار folder من الجدول اللي تحت، وافتح الـ file اللي اسمه `index.html` جوّاه، زي [الـ folder ده](02-the-event-loop). مش محتاج تعمل install لأي حاجة.
+3. **حلّ المشكلة.** عدّل في الـ file اللي الـ exercise بيقول عليه، غالباً `app.js`، اعمل reload، ودوس **Check my work**.
 
 ## اختار topic
 
@@ -22,6 +22,7 @@
 |---|---|---|---|
 | 1 | [How the browser works](01-how-the-browser-works) | ست demos تشغّلهم | [اتفرّج](https://youtu.be/33ZThayQdeM) (12 دقيقة) |
 | 2 | [The event loop](02-the-event-loop) | **Exercise:** الـ report اللي بيهنّج | [اتفرّج](https://youtu.be/JHBV4muz-x0) (10 دقايق) |
+| 3 | [DevTools](03-devtools) | **Exercise:** page حجز فيها ست شكاوى | [اتفرّج](https://youtu.be/iPS26XNymRM) (12 دقيقة) |
 
 ## الفكرة ماشية إزاي
 

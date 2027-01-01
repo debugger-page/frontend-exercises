@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>The broken booking page · debugger;</title>
+<link rel="icon" href="../assets/logo.png">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="brand" href="../index.html"><img src="../assets/logo.png" alt=""><span>debugger<b>;</b></span></a>
+<h1>The broken booking page</h1>
+<p class="mute">Frontend · Ep 3 · DevTools</p>
+<p>Six people complained about this page. Open DevTools, find the evidence, then fix <code>app.js</code> and <code>style.css</code>.</p>
+
+<div class="card" id="show">
+  <p id="offer">Offer: one free drink with every ticket</p>
+  <img id="poster" alt="Poster of the festival">
+  <h2 id="title">Summer festival</h2>
+  <p class="tickets">Your tickets: 100, 150 and 250 EGP. Total: <strong id="total"></strong></p>
+  <label>Time <select id="times"></select></label>
+  <label>Your name <input id="name" autocomplete="off"></label>
+  <p id="note"></p>
+</div>
+
+<div class="card">
+  <h2>Did you fix it?</h2>
+  <p class="mute">Six checks, one for each complaint.</p>
+  <button id="check" class="main">Check my work</button>
+  <ul id="results" aria-live="polite"></ul>
+</div>
+<script src="visitor.js"></script>
+<script src="app.js"></script>
+<script src="check.js"></script>
+</body>
+</html>

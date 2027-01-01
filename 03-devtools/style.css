@@ -1,0 +1,6 @@
+/* You can edit this file. */
+#show img { display: block; width: 100%; max-width: 600px; min-height: 40px; }
+#show h2 { margin: 16px 0 0; }
+#show .tickets { padding: 0; border: 0; margin: 190px 0 0; }
+#offer { padding: 10px 16px; border-radius: 10px; background: #f2b33d; color: #2a2830; font-weight: 600; }
+#show label { display: block; margin-top: 14px; }
